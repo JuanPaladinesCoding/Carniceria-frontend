@@ -17,7 +17,7 @@ export const AdminEstadisticas = () => {
       {/* Header Row */}
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
         <div>
-          <h1 className="font-serif font-black text-2xl text-gray-900">Análisis de Ventas</h1>
+          <h1 className="font-admin font-black text-2xl text-gray-900">Análisis de Ventas</h1>
           <p className="text-xs text-gray-500 mt-1">Supervisa ingresos, ganancias brutas y rendimiento de transacciones.</p>
         </div>
 
@@ -63,7 +63,7 @@ export const AdminEstadisticas = () => {
           {/* Margins */}
           <div className="bg-white border border-primary-100/50 rounded-2xl p-5 shadow-sm">
             <span className="text-[10px] text-gray-400 font-bold uppercase tracking-wider block">Ganancia Bruta</span>
-            <span className="font-serif font-black text-xl text-primary-950 block mt-1">
+            <span className="font-admin font-black text-xl text-primary-950 block mt-1">
               ${(totals?.gananciaBruta ?? 0).toFixed(2)}
             </span>
             <span className="text-[9px] text-green-700 font-bold mt-1 inline-block bg-green-50 px-1.5 py-0.5 rounded leading-none">
@@ -82,7 +82,7 @@ export const AdminEstadisticas = () => {
           {/* Cashback Redimido */}
           <div className="bg-white border border-primary-100/50 rounded-2xl p-5 shadow-sm">
             <span className="text-[10px] text-gray-400 font-bold uppercase tracking-wider block">Cashback Redimido</span>
-            <span className="font-serif font-black text-xl text-amber-700 block mt-1 font-mono">
+            <span className="font-admin font-black text-xl text-amber-700 block mt-1 font-mono">
               ${(totals?.cashbackRedimido ?? 0).toFixed(2)}
             </span>
           </div>
@@ -91,7 +91,7 @@ export const AdminEstadisticas = () => {
 
       {/* Chart Panel */}
       <div className="bg-white border border-primary-100/50 rounded-3xl p-6 shadow-sm">
-        <h2 className="font-serif font-bold text-lg text-gray-950 mb-6 flex items-center">
+        <h2 className="font-admin font-bold text-lg text-gray-950 mb-6 flex items-center">
           <TrendingUp className="w-5 h-5 mr-2 text-primary" />
           Tendencia de Ingresos & Ganancia Bruta ($)
         </h2>

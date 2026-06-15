@@ -30,7 +30,7 @@ export const CarritoPage = () => {
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-grow w-full">
         {/* Title */}
         <div className="mb-10 text-left">
-          <h1 className="font-serif font-black text-3xl text-gray-950 leading-tight mb-2">
+          <h1 className="font-display font-black text-3xl text-gray-950 leading-tight mb-2">
             Tu Carrito de Compras
           </h1>
           <p className="text-gray-500 text-sm">
@@ -44,7 +44,7 @@ export const CarritoPage = () => {
             <div className="w-16 h-16 bg-primary-50 rounded-full flex items-center justify-center text-primary mb-4">
               <ShoppingBag className="w-8 h-8" />
             </div>
-            <h2 className="font-serif font-bold text-xl text-gray-800 mb-2">
+            <h2 className="font-display font-bold text-xl text-gray-800 mb-2">
               Tu carrito está vacío
             </h2>
             <p className="text-gray-500 text-sm max-w-sm mb-8 leading-relaxed">
@@ -76,7 +76,7 @@ export const CarritoPage = () => {
                         />
                       </div>
                       <div>
-                        <h4 className="font-serif font-bold text-base text-gray-950 leading-tight">
+                        <h4 className="font-display font-bold text-base text-gray-950 leading-tight">
                           {item.nombre}
                         </h4>
                         <div className="text-xs text-gray-500 mt-1 flex flex-wrap gap-2">
@@ -120,7 +120,7 @@ export const CarritoPage = () => {
                       {/* Subtotal & Delete */}
                       <div className="flex items-center space-x-4">
                         <div className="text-right">
-                          <span className="font-serif font-black text-lg text-primary-950 block">
+                          <span className="font-display font-black text-lg text-primary-950 block">
                             ${(item.precioVenta * item.cantidad).toFixed(2)}
                           </span>
                         </div>
@@ -151,7 +151,7 @@ export const CarritoPage = () => {
 
             {/* Summary Sidebar - Right Column (4 cols) */}
             <div className="lg:col-span-4 bg-cream-50/50 border border-primary-100 rounded-2xl p-6 shadow-sm">
-              <h3 className="font-serif font-bold text-lg text-gray-950 mb-6">
+              <h3 className="font-display font-bold text-lg text-gray-950 mb-6">
                 Resumen de Compra
               </h3>
 
@@ -168,8 +168,8 @@ export const CarritoPage = () => {
 
               {/* Subtotal sin envío */}
               <div className="flex justify-between items-baseline mb-3">
-                <span className="font-serif font-bold text-gray-900 text-lg">Total estimado:</span>
-                <span className="font-serif font-black text-2xl text-primary-950">${subtotal.toFixed(2)}</span>
+                <span className="font-display font-bold text-gray-900 text-lg">Total estimado:</span>
+                <span className="font-display font-black text-2xl text-primary-950">${subtotal.toFixed(2)}</span>
               </div>
 
               {/* Aviso zona */}

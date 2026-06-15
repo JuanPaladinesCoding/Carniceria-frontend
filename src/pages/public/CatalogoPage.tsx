@@ -84,9 +84,9 @@ export const CatalogoPage = () => {
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex-grow w-full">
         {/* Title */}
         <div className="mb-8 text-left">
-          <h1 className="font-serif font-black text-3xl text-gray-950 mb-2">
-            Catálogo de Productos
-          </h1>
+          <h1 className="font-display font-black text-3xl text-gray-950 mb-2 uppercase">
+  Catálogo de Productos
+</h1>
           <p className="text-sm text-gray-500">
             Explora nuestra variedad de cortes frescos y embutidos con calidad premium garantizada.
           </p>

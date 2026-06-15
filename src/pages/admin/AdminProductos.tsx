@@ -32,7 +32,7 @@ export const AdminProductos = () => {
       {/* Header Row */}
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
         <div>
-          <h1 className="font-serif font-black text-2xl text-gray-900">Gestión de Productos</h1>
+          <h1 className="font-admin font-black text-2xl text-gray-900">Gestión de Productos</h1>
           <p className="text-xs text-gray-500 mt-1">Crea, edita y desactiva productos del catálogo de la carnicería.</p>
         </div>
 

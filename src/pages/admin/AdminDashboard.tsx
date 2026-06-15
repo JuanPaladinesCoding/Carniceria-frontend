@@ -33,7 +33,7 @@ export const AdminDashboard = () => {
       {/* Title & Refresh */}
       <div className="flex justify-between items-center">
         <div>
-          <h1 className="font-serif font-black text-2xl text-gray-900">Resumen Diario</h1>
+          <h1 className="font-admin font-black text-2xl text-gray-900">Resumen Diario</h1>
           <p className="text-xs text-gray-500 mt-1">Monitorea el flujo de pedidos y stock crítico en tiempo real.</p>
         </div>
         <button
@@ -54,7 +54,7 @@ export const AdminDashboard = () => {
           </div>
           <div>
             <span className="text-xs text-gray-500 font-semibold uppercase tracking-wider block">Pedidos Activos</span>
-            <span className="font-serif font-black text-2xl text-gray-900 block mt-0.5">{totalActivos}</span>
+            <span className="font-admin font-black text-2xl text-gray-900 block mt-0.5">{totalActivos}</span>
           </div>
         </div>
 
@@ -65,7 +65,7 @@ export const AdminDashboard = () => {
           </div>
           <div>
             <span className="text-xs text-gray-500 font-semibold uppercase tracking-wider block">Alertas de Stock</span>
-            <span className="font-serif font-black text-2xl text-gray-900 block mt-0.5">{totalAlertas}</span>
+            <span className="font-admin font-black text-2xl text-gray-900 block mt-0.5">{totalAlertas}</span>
           </div>
         </div>
 
@@ -76,7 +76,7 @@ export const AdminDashboard = () => {
           </div>
           <div>
             <span className="text-xs text-gray-500 font-semibold uppercase tracking-wider block">Ventas en Cola</span>
-            <span className="font-serif font-black text-2xl text-gray-900 block mt-0.5">${totalHoyEstimado.toFixed(2)}</span>
+            <span className="font-admin font-black text-2xl text-gray-900 block mt-0.5">${totalHoyEstimado.toFixed(2)}</span>
           </div>
         </div>
       </div>
@@ -87,7 +87,7 @@ export const AdminDashboard = () => {
         {/* Left: Active orders list (8 cols) */}
         <div className="lg:col-span-8 bg-white border border-primary-100/50 rounded-3xl p-6 shadow-sm">
           <div className="flex justify-between items-center mb-6">
-            <h2 className="font-serif font-bold text-lg text-gray-950 flex items-center">
+            <h2 className="font-admin font-bold text-lg text-gray-950 flex items-center">
               <ShoppingBag className="w-5 h-5 mr-2 text-primary" />
               Pedidos Activos
             </h2>
@@ -142,7 +142,7 @@ export const AdminDashboard = () => {
         {/* Right: Low stock list (4 cols) */}
         <div className="lg:col-span-4 bg-white border border-primary-100/50 rounded-3xl p-6 shadow-sm">
           <div className="flex justify-between items-center mb-6">
-            <h2 className="font-serif font-bold text-lg text-gray-950 flex items-center">
+            <h2 className="font-admin font-bold text-lg text-gray-950 flex items-center">
               <AlertTriangle className="w-5 h-5 mr-2 text-amber-500" />
               Alertas de Stock
             </h2>

@@ -126,7 +126,7 @@ export const AdminCrearProducto = () => {
       </Link>
 
       <div className="bg-white border border-primary-100/50 rounded-3xl p-6 sm:p-8 shadow-sm">
-        <h1 className="font-serif font-black text-2xl text-gray-950 mb-6 flex items-center">
+        <h1 className="font-admin font-black text-2xl text-gray-950 mb-6 flex items-center">
           <PlusCircle className="w-6 h-6 mr-2 text-primary" />
           {isEditMode ? 'Editar Producto' : 'Crear Nuevo Producto'}
         </h1>

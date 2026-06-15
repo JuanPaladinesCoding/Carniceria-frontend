@@ -105,7 +105,7 @@ export const AdminInventario = () => {
       {/* Title */}
       <div className="flex justify-between items-center">
         <div>
-          <h1 className="font-serif font-black text-2xl text-gray-900">Control de Inventario</h1>
+          <h1 className="font-admin font-black text-2xl text-gray-900">Control de Inventario</h1>
           <p className="text-xs text-gray-500 mt-1">
             Supervisa el inventario disponible y registra mermas de carne o embutidos dañados.
           </p>
@@ -125,7 +125,7 @@ export const AdminInventario = () => {
         
         {/* Left Column: Products List (8 cols) */}
         <div className="lg:col-span-8 bg-white border border-primary-100/50 rounded-3xl p-6 shadow-sm">
-          <h2 className="font-serif font-bold text-lg text-gray-950 mb-6 flex items-center">
+          <h2 className="font-admin font-bold text-lg text-gray-950 mb-6 flex items-center">
             <Scale className="w-5 h-5 mr-2 text-primary" />
             Stock Actual de Productos
           </h2>
@@ -202,7 +202,7 @@ export const AdminInventario = () => {
 
         {/* Right Column: Merma History (4 cols) */}
         <div className="lg:col-span-4 bg-white border border-primary-100/50 rounded-3xl p-6 shadow-sm">
-          <h2 className="font-serif font-bold text-lg text-gray-950 mb-6 flex items-center">
+          <h2 className="font-admin font-bold text-lg text-gray-950 mb-6 flex items-center">
             <AlertTriangle className="w-5 h-5 mr-2 text-primary" />
             Historial de Mermas
           </h2>
@@ -244,7 +244,7 @@ export const AdminInventario = () => {
       {selectedProduct && (
         <div className="fixed inset-0 z-50 bg-black/55 flex items-center justify-center p-4">
           <form onSubmit={handleSubmitMerma} className="bg-white border border-primary-100 rounded-3xl p-6 sm:p-8 shadow-xl max-w-md w-full text-xs">
-            <h3 className="font-serif font-bold text-lg text-gray-900 border-b border-gray-100 pb-3 mb-5">
+            <h3 className="font-admin font-bold text-lg text-gray-900 border-b border-gray-100 pb-3 mb-5">
               Registrar Merma de Producto
             </h3>
             
@@ -314,7 +314,7 @@ export const AdminInventario = () => {
       {selectedAdjustProduct && (
         <div className="fixed inset-0 z-50 bg-black/55 flex items-center justify-center p-4">
           <form onSubmit={handleSubmitAdjust} className="bg-white border border-primary-100 rounded-3xl p-6 sm:p-8 shadow-xl max-w-md w-full text-xs">
-            <h3 className="font-serif font-bold text-lg text-gray-900 border-b border-gray-100 pb-3 mb-5">
+            <h3 className="font-admin font-bold text-lg text-gray-900 border-b border-gray-100 pb-3 mb-5">
               Reabastecer Stock / Ingreso de Mercadería
             </h3>
             

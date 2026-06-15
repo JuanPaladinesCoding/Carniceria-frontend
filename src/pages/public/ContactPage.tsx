@@ -41,9 +41,9 @@ export const ContactPage = () => {
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-grow w-full">
         {/* Title & Subtitle */}
         <div className="mb-10 text-left">
-          <h1 className="font-serif font-black text-4xl text-gray-950 leading-tight mb-2">
-            Contáctanos
-          </h1>
+          <h1 className="font-display font-black text-4xl text-gray-950 leading-tight mb-2">
+  Contáctanos
+</h1>
           <p className="text-gray-500 text-sm">
             ¿Tienes preguntas sobre nuestros productos o quieres hacer un pedido especial? Escríbenos o llámanos directamente.
           </p>
@@ -54,9 +54,7 @@ export const ContactPage = () => {
           
           {/* Contact Form - Left Column (7 cols) */}
           <div className="lg:col-span-7 bg-cream-50/50 border border-primary-100 rounded-2xl p-6 sm:p-8">
-            <h2 className="font-serif font-bold text-xl text-gray-900 mb-6">
-              Envíanos un Mensaje
-            </h2>
+            
 
             {submitted ? (
               <div className="bg-green-50 border border-green-200 text-green-800 p-6 rounded-lg text-center font-medium animate-pulse">

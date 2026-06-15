@@ -16,7 +16,7 @@ export const AdminClientes = () => {
       
       {/* Title */}
       <div>
-        <h1 className="font-serif font-black text-2xl text-gray-900">Directorio de Clientes</h1>
+        <h1 className="font-admin font-black text-2xl text-gray-900">Directorio de Clientes</h1>
         <p className="text-xs text-gray-500 mt-1 font-sans">
           Consulta la base de datos de compradores registrados, números de contacto y saldos de cashback.
         </p>
@@ -51,7 +51,7 @@ export const AdminClientes = () => {
       ) : (
         <>
           <div className="bg-white border border-primary-100/50 rounded-3xl p-6 shadow-sm overflow-hidden">
-            <h2 className="font-serif font-bold text-lg text-gray-950 mb-6 flex items-center">
+            <h2 className="font-admin font-bold text-lg text-gray-950 mb-6 flex items-center">
               <Users className="w-5 h-5 mr-2 text-primary" />
               Lista de Compradores
             </h2>

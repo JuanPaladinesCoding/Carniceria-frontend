@@ -30,7 +30,10 @@ export default {
       fontFamily: {
         serif: ['"Playfair Display"', 'Georgia', 'serif'],
         sans: ['Outfit', 'Inter', 'sans-serif'],
+        display: ['Oswald', 'sans-serif'],
+        admin: ['"Space Grotesk"', 'sans-serif'],
       }
+      
     },
   },
   plugins: [],

@@ -46,8 +46,8 @@ export const HomePage = () => {
 
             {/* Title */}
             <h1 className="font-serif font-black text-5xl md:text-6xl text-white leading-tight mb-6">
-              La Mejor Carne,<br />
-              <span className="text-cream-200">Tu Mesa</span>
+              La Mejor Carne<br />
+              <span className="text-cream-200">A Tu Mesa</span>
             </h1>
 
             {/* Description */}
@@ -91,7 +91,7 @@ export const HomePage = () => {
                 <Star className="w-6 h-6" />
               </div>
               <div>
-                <h4 className="font-bold text-sm text-gray-900 uppercase tracking-wider">Calidad Premium</h4>
+                <h4 className="font-display text-sm text-gray-900 uppercase tracking-wider">Calidad Premium</h4>
                 <p className="text-xs text-gray-500">Selección manual diaria</p>
               </div>
             </div>
@@ -102,7 +102,7 @@ export const HomePage = () => {
                 <Award className="w-6 h-6" />
               </div>
               <div>
-                <h4 className="font-bold text-sm text-gray-900 uppercase tracking-wider">Entrega Rápida</h4>
+                <h4 className="font-display text-sm text-gray-900 uppercase tracking-wider">Entrega Rápida</h4>
                 <p className="text-xs text-gray-500">Mismo día disponible</p>
               </div>
             </div>
@@ -113,7 +113,7 @@ export const HomePage = () => {
                 <ShieldAlert className="w-6 h-6" />
               </div>
               <div>
-                <h4 className="font-bold text-sm text-gray-900 uppercase tracking-wider">100% Fresco</h4>
+                <h4 className="font-display text-sm text-gray-900 uppercase tracking-wider">100% Fresco</h4>
                 <p className="text-xs text-gray-500">Sin conservantes dañinos</p>
               </div>
             </div>
@@ -124,9 +124,9 @@ export const HomePage = () => {
       {/* Product Catalog Section */}
       <section id="nuestros-productos" className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="mb-10">
-          <h2 className="font-serif font-black text-3xl md:text-4xl text-gray-950 leading-tight mb-2">
-            Nuestros Productos
-          </h2>
+          <h2 className="font-display font-black text-3xl md:text-4xl text-gray-950 leading-tight mb-2 uppercase">
+  Nuestros Productos
+</h2>
           <p className="text-sm text-gray-500">
             Carnes por libra &middot; Embutidos por paquete
           </p>

@@ -96,7 +96,7 @@ export const AdminCategorias = () => {
 
       {/* Title */}
       <div>
-        <h1 className="font-serif font-black text-2xl text-gray-900">Categorías del Catálogo</h1>
+        <h1 className="font-admin font-black text-2xl text-gray-900">Categorías del Catálogo</h1>
         <p className="text-xs text-gray-500 mt-1">
           Administra las clasificaciones de carnes y embutidos para estructurar la tienda pública.
         </p>
@@ -107,7 +107,7 @@ export const AdminCategorias = () => {
 
         {/* Table - Left Column */}
         <div className="lg:col-span-7 bg-white border border-primary-100/50 rounded-3xl p-6 shadow-sm">
-          <h2 className="font-serif font-bold text-lg text-gray-950 mb-6 flex items-center">
+          <h2 className="font-admin font-bold text-lg text-gray-950 mb-6 flex items-center">
             <FolderTree className="w-5 h-5 mr-2 text-primary" />
             Categorías Existentes
           </h2>
@@ -180,7 +180,7 @@ export const AdminCategorias = () => {
 
         {/* Form - Right Column */}
         <div className="lg:col-span-5 bg-cream-50/50 border border-primary-100 rounded-3xl p-6 sm:p-8 shadow-sm">
-          <h2 className="font-serif font-bold text-lg text-gray-950 mb-6 flex items-center">
+          <h2 className="font-admin font-bold text-lg text-gray-950 mb-6 flex items-center">
             <Plus className="w-5 h-5 mr-2 text-primary" />
             Nueva Categoría
           </h2>
@@ -240,7 +240,7 @@ export const AdminCategorias = () => {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-6">
-              <h2 className="font-serif font-bold text-lg text-gray-950 flex items-center">
+              <h2 className="font-admin font-bold text-lg text-gray-950 flex items-center">
                 <Pencil className="w-5 h-5 mr-2 text-primary" />
                 Editar Categoría
               </h2>

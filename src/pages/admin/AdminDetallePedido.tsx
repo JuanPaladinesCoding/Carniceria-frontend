@@ -122,7 +122,7 @@ export const AdminDetallePedido = () => {
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-gray-100 pb-6 mb-6">
           <div>
             <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest block">Código Interno</span>
-            <h1 className="font-serif font-black text-2xl text-gray-950 mt-1">{pedido.codigoPedido}</h1>
+            <h1 className="font-admin font-black text-2xl text-gray-950 mt-1">{pedido.codigoPedido}</h1>
             <p className="text-xs text-gray-500 mt-1 flex items-center">
               <Clock className="w-3.5 h-3.5 mr-1" /> Creación: {formattedDate}
             </p>
@@ -220,7 +220,7 @@ export const AdminDetallePedido = () => {
             <div className="bg-white border border-primary-100 rounded-3xl p-6 sm:p-8 shadow-xl max-w-lg w-full max-h-[90vh] overflow-y-auto">
               <div className="flex items-center space-x-2 border-b border-gray-100 pb-4 mb-5">
                 <Scale className="w-6 h-6 text-primary animate-pulse" />
-                <h3 className="font-serif font-bold text-lg text-gray-900">Registrar Pesajes Reales</h3>
+                <h3 className="font-admin font-bold text-lg text-gray-900">Registrar Pesajes Reales</h3>
               </div>
               
               <p className="text-xs text-gray-500 mb-4 leading-relaxed">
@@ -284,7 +284,7 @@ export const AdminDetallePedido = () => {
         {/* Customer & address details */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
           <div className="border border-primary-100 rounded-2xl p-5 bg-cream-50/20">
-            <h3 className="font-serif font-bold text-base text-gray-950 mb-3 flex items-center">
+            <h3 className="font-admin font-bold text-base text-gray-950 mb-3 flex items-center">
               <MapPin className="w-4 h-4 mr-2 text-primary" />
               Destinatario y Envío
             </h3>
@@ -296,7 +296,7 @@ export const AdminDetallePedido = () => {
           </div>
 
           <div className="border border-primary-100 rounded-2xl p-5 bg-cream-50/20">
-            <h3 className="font-serif font-bold text-base text-gray-950 mb-3 flex items-center">
+            <h3 className="font-admin font-bold text-base text-gray-950 mb-3 flex items-center">
               <CreditCard className="w-4 h-4 mr-2 text-primary" />
               Transacción & Pago
             </h3>
@@ -316,7 +316,7 @@ export const AdminDetallePedido = () => {
 
         {/* Items list table */}
         <div className="border border-primary-100 rounded-3xl p-6 bg-white">
-          <h2 className="font-serif font-bold text-base text-gray-950 mb-4 flex items-center">
+          <h2 className="font-admin font-bold text-base text-gray-950 mb-4 flex items-center">
             <ShoppingBag className="w-4 h-4 mr-2 text-primary" />
             Productos Comprados
           </h2>
@@ -359,7 +359,7 @@ export const AdminDetallePedido = () => {
                       )}
                     </td>
                     <td className="py-3.5 text-right">${det.precioUnitarioMomentoCompra.toFixed(2)}</td>
-                    <td className="py-3.5 text-right font-serif font-bold">${det.subtotal.toFixed(2)}</td>
+                    <td className="py-3.5 text-right font-admin font-bold">${det.subtotal.toFixed(2)}</td>
                   </tr>
                 ))}
               </tbody>
@@ -386,14 +386,14 @@ export const AdminDetallePedido = () => {
                   <span>${pedido.totalEstimado.toFixed(2)}</span>
                 </div>
                 <div className="flex justify-between items-baseline pt-2 border-t border-dashed border-gray-200">
-                  <span className="font-serif font-bold text-gray-900 text-sm">Total Real Final:</span>
-                  <span className="font-serif font-black text-xl text-primary-900">${pedido.totalReal.toFixed(2)}</span>
+                  <span className="font-admin font-bold text-gray-900 text-sm">Total Real Final:</span>
+                  <span className="font-admin font-black text-xl text-primary-900">${pedido.totalReal.toFixed(2)}</span>
                 </div>
               </>
             ) : (
               <div className="flex justify-between items-baseline pt-2 border-t border-dashed border-gray-200">
-                <span className="font-serif font-bold text-gray-900 text-sm">Total Estimado:</span>
-                <span className="font-serif font-black text-xl text-primary-950">${pedido.totalEstimado.toFixed(2)}</span>
+                <span className="font-admin font-bold text-gray-900 text-sm">Total Estimado:</span>
+                <span className="font-admin font-black text-xl text-primary-950">${pedido.totalEstimado.toFixed(2)}</span>
               </div>
             )}
           </div>

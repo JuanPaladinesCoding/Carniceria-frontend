@@ -45,7 +45,7 @@ export const AdminPedidos = () => {
       
       {/* Title */}
       <div>
-        <h1 className="font-serif font-black text-2xl text-gray-900">Gestión de Pedidos</h1>
+        <h1 className="font-admin font-black text-2xl text-gray-900">Gestión de Pedidos</h1>
         <p className="text-xs text-gray-500 mt-1">
           Revisa y procesa pedidos, confirma pesajes en balanza y actualiza estados de despacho.
         </p>
@@ -82,7 +82,7 @@ export const AdminPedidos = () => {
       ) : pedidos.length === 0 ? (
         <div className="text-center py-20 bg-white border border-gray-200 rounded-3xl p-8 flex flex-col items-center">
           <ClipboardList className="w-14 h-14 text-gray-400 mb-4" />
-          <h2 className="font-serif font-bold text-xl text-gray-800 mb-2">No hay pedidos</h2>
+          <h2 className="font-admin font-bold text-xl text-gray-800 mb-2">No hay pedidos</h2>
           <p className="text-gray-500 text-sm max-w-sm">
             No encontramos ningún pedido registrado {selectedEstado !== 'TODOS' ? `con estado "${selectedEstado.replace('_', ' ')}"` : ''}.
           </p>
@@ -128,7 +128,7 @@ export const AdminPedidos = () => {
                   <div className="flex items-center justify-between sm:justify-end gap-6 w-full sm:w-auto border-t sm:border-t-0 pt-4 sm:pt-0">
                     <div className="text-left sm:text-right">
                       <span className="text-[10px] text-gray-400 font-bold block uppercase">Monto Total:</span>
-                      <span className="font-serif font-black text-lg text-primary-950">
+                      <span className="font-admin font-black text-lg text-primary-950">
                         ${(pedido.totalReal || pedido.totalEstimado).toFixed(2)}
                       </span>
                     </div>

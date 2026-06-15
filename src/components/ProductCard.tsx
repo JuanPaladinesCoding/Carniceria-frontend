@@ -99,9 +99,9 @@ export const ProductCard = ({ producto }: ProductCardProps) => {
 
       {/* Body content */}
       <div className="p-5 flex flex-col flex-grow">
-        <h4 className="font-serif font-bold text-lg text-gray-900 leading-tight mb-2">
-          {producto.nombre}
-        </h4>
+        <h4 className="font-display font-bold text-lg text-gray-900 leading-tight mb-2">
+  {producto.nombre}
+</h4>
         <p className="text-gray-500 text-xs leading-relaxed mb-4 flex-grow line-clamp-3">
           {producto.descripcion}
         </p>
