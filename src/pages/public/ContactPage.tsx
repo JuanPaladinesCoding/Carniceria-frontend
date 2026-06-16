@@ -194,7 +194,7 @@ export const ContactPage = () => {
               </div>
               <div>
                 <h3 className="font-bold text-sm text-gray-900">Correo</h3>
-                <p className="text-sm font-semibold text-primary-900 mt-0.5">info@carniceriasanchez.com</p>
+                <p className="text-sm font-semibold text-primary-900 mt-0.5">carnexcontabilidad@gmail.com</p>
               </div>
             </div>
 
