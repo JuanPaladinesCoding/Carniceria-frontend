@@ -54,8 +54,8 @@ export const Footer = () => {
               </li>
               <li className="flex items-center">
                 <Mail className="w-4 h-4 mr-3 text-primary-600 flex-shrink-0" />
-                <a href="mailto:info@carniceriasanchez.com" className="hover:text-primary transition-colors">
-                  info@carniceriasanchez.com
+                <a href="mailto:carnexcontabilidad@carnicer.com" className="hover:text-primary transition-colors">
+                  carnexcontabilidad@gmail.com
                 </a>
               </li>
             </ul>
