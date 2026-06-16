@@ -152,7 +152,6 @@ export const DetallePedidoPage = () => {
                   <th className="pb-3">Producto</th>
                   <th className="pb-3 text-center">Corte</th>
                   <th className="pb-3 text-center">Solicitado</th>
-                  <th className="pb-3 text-center">Real Pesado</th>
                   <th className="pb-3 text-right">Precio</th>
                   <th className="pb-3 text-right">Subtotal</th>
                 </tr>
@@ -160,9 +159,9 @@ export const DetallePedidoPage = () => {
               <tbody className="divide-y divide-gray-100">
                 {pedido.detalles.map((det) => (
                   <tr key={det.id} className="align-middle">
-                    <td className="py-4 font-bold text-gray-800">{det.producto.nombre}</td>
+                    <td className="py-4 font-bold text-gray-800">{det.productoNombre}</td>
                     <td className="py-4 text-center">
-                      {det.grosorCorte && det.producto.tipoUnidad !== 'UNIDAD' ? (
+                      {det.grosorCorte && det.tipoUnidad !== 'UNIDAD' ? (
                         <span className="bg-cream-100 text-primary-900 font-bold px-2 py-0.5 rounded text-[10px] uppercase">
                           {det.grosorCorte.toLowerCase()}
                         </span>
@@ -171,16 +170,7 @@ export const DetallePedidoPage = () => {
                       )}
                     </td>
                     <td className="py-4 text-center">
-                      {det.cantidadSolicitada} {det.producto.tipoUnidad.toLowerCase() === 'libra' ? 'lbs' : det.producto.tipoUnidad.toLowerCase() === 'unidad' ? 'u' : det.producto.tipoUnidad.toLowerCase()}
-                    </td>
-                    <td className="py-4 text-center font-semibold">
-                      {det.cantidadReal !== undefined ? (
-                        <span className="text-primary-900 font-bold">
-                          {det.cantidadReal} {det.producto.tipoUnidad.toLowerCase() === 'libra' ? 'lbs' : det.producto.tipoUnidad.toLowerCase()}
-                        </span>
-                      ) : (
-                        <span className="text-gray-400 italic text-xs">Pendiente de balanza</span>
-                      )}
+                      {det.cantidadSolicitada} {det.tipoUnidad.toLowerCase() === 'libra' ? 'lbs' : det.tipoUnidad.toLowerCase() === 'unidad' ? 'u' : det.tipoUnidad.toLowerCase()}
                     </td>
                     <td className="py-4 text-right">${det.precioUnitarioMomentoCompra.toFixed(2)}</td>
                     <td className="py-4 text-right font-serif font-bold">${det.subtotal.toFixed(2)}</td>
