@@ -57,7 +57,7 @@ export const AdminLayout = () => {
             </div>
             <div className="flex flex-col text-left">
               <span className="font-serif font-black text-base leading-tight tracking-tight text-cream-200">
-                Sánchez Admin
+                CARNITAS Admin
               </span>
               <span className="font-sans font-bold text-[9px] tracking-wider text-red-400 uppercase leading-none">
                 Carnicería
