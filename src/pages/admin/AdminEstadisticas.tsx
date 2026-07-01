@@ -4,8 +4,14 @@ import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContai
 import { TrendingUp, Calendar, AlertCircle } from 'lucide-react'
 
 export const AdminEstadisticas = () => {
-  const [inicio, setInicio] = useState('2026-06-01')
-  const [fin, setFin] = useState('2026-06-08') // Current time context is June 8, 2026
+  // Rango por defecto: del primer día del mes actual hasta hoy.
+  // Rango por defecto: del primer día del mes actual hasta hoy.
+  const hoy = new Date()
+  const primerDiaMes = new Date(hoy.getFullYear(), hoy.getMonth(), 1)
+  const aISO = (d: Date) => d.toISOString().split('T')[0]
+
+  const [inicio, setInicio] = useState(aISO(primerDiaMes))
+  const [fin, setFin] = useState(aISO(hoy))
 
   // Fetch sales charts and totals
   const { data: salesData = [], isLoading: loadingChart } = useVentasDashboard(inicio, fin)

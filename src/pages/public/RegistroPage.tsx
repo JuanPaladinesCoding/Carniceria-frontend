@@ -14,6 +14,7 @@ type RegistroForm = {
   correo: string
   contrasena: string
   telefono?: string
+  cedula: string
 }
 
 export const RegistroPage = () => {
@@ -132,7 +133,22 @@ export const RegistroPage = () => {
                 <p className="text-red-600 text-xs mt-1.5 font-medium">{errors.correo.message}</p>
               )}
             </div>
-
+              {/* Cédula */}
+            <div>
+              <label className="block text-xs font-bold uppercase tracking-wider text-gray-600 mb-2">
+                Cédula *
+              </label>
+              <input
+                type="text"
+                {...register('cedula')}
+                placeholder="0123456789"
+                maxLength={10}
+                className="w-full bg-cream-50 border border-primary-200/50 rounded-lg px-4 py-2.5 text-sm focus:outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 transition-colors"
+              />
+              {errors.cedula && (
+                <p className="text-red-600 text-xs mt-1.5 font-medium">{errors.cedula.message}</p>
+              )}
+            </div>
             {/* Teléfono */}
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-gray-600 mb-2">

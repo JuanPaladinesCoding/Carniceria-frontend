@@ -11,7 +11,8 @@ export const registroSchema = z.object({
   apellido: z.string().min(1, 'El apellido es requerido'),
   correo: z.string().email('Correo inválido'),
   contrasena: z.string().min(8, 'Mínimo 8 caracteres'),
-  telefono: z.string().optional()
+  telefono: z.string().optional(),
+  cedula: z.string().length(10, 'La cédula debe tener 10 dígitos').regex(/^\d+$/, 'Solo números')
 })
 
 export const checkoutSchema = z.object({

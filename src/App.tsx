@@ -23,6 +23,8 @@ const MiCashbackPage = lazy(() => import('./pages/client/MiCashbackPage').then(m
 
 // Admin Protected Pages — lazy: solo las usa el administrador. Un cliente
 // normal nunca descarga este código, lo que aligera su carga inicial.
+const AdminVistaFactura = lazy(() => import('./pages/admin/AdminVistaFactura').then(m => ({ default: m.AdminVistaFactura })))
+const AdminFacturas = lazy(() => import('./pages/admin/AdminFacturas').then(m => ({ default: m.AdminFacturas })))
 const AdminLayout = lazy(() => import('./pages/admin/AdminLayout').then(m => ({ default: m.AdminLayout })))
 const AdminDashboard = lazy(() => import('./pages/admin/AdminDashboard').then(m => ({ default: m.AdminDashboard })))
 const AdminPedidos = lazy(() => import('./pages/admin/AdminPedidos').then(m => ({ default: m.AdminPedidos })))
@@ -78,6 +80,8 @@ function App() {
             <Route path="inventario" element={<AdminInventario />} />
             <Route path="clientes" element={<AdminClientes />} />
             <Route path="estadisticas" element={<AdminEstadisticas />} />
+            <Route path="facturas" element={<AdminFacturas />} />
+            <Route path="facturas/:id" element={<AdminVistaFactura />} />
           </Route>
         </Route>
 

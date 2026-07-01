@@ -26,7 +26,8 @@ export const AdminCrearProducto = () => {
     precioVenta: '0',
     stockInicial: '0',
     stockMinimo: '2.0',
-    permiteCorte: true
+    permiteCorte: true,
+    tarifaIva: 0
   })
 
   const [loadingProduct, setLoadingProduct] = useState(false)
@@ -49,7 +50,8 @@ export const AdminCrearProducto = () => {
             precioVenta: prod.precioVenta.toString(),
             stockInicial: prod.stockActual.toString(),
             stockMinimo: prod.stockMinimo.toString(),
-            permiteCorte: prod.permiteCorte !== false
+            permiteCorte: prod.permiteCorte !== false,
+            tarifaIva: prod.tarifaIva ?? 0
           })
         })
         .catch((e) => {
@@ -80,7 +82,8 @@ export const AdminCrearProducto = () => {
             precioCosto: Number(formData.precioCosto) || 0,
             precioVenta: Number(formData.precioVenta) || 0,
             stockMinimo: Number(formData.stockMinimo) || 0,
-            permiteCorte: formData.permiteCorte
+            permiteCorte: formData.permiteCorte,
+            tarifaIva: Number(formData.tarifaIva)
           }
         })
         alert('Producto actualizado con éxito')
@@ -96,7 +99,8 @@ export const AdminCrearProducto = () => {
           precioVenta: Number(formData.precioVenta) || 0,
           stockInicial: Number(formData.stockInicial) || 0,
           stockMinimo: Number(formData.stockMinimo) || 0,
-          permiteCorte: formData.permiteCorte
+          permiteCorte: formData.permiteCorte,
+          tarifaIva: Number(formData.tarifaIva)
         })
         alert('Producto creado con éxito')
       }
@@ -298,6 +302,24 @@ export const AdminCrearProducto = () => {
                 </span>
               </span>
             </label>
+          </div>
+
+          {/* Tarifa de IVA — para facturación */}
+          <div>
+            <label className="block text-xs font-bold uppercase tracking-wider text-gray-600 mb-2">
+              Tarifa de IVA (Facturación)
+            </label>
+            <select
+              value={formData.tarifaIva}
+              onChange={(e) => setFormData({ ...formData, tarifaIva: Number(e.target.value) })}
+              className="w-full bg-cream-50 border border-primary-200/50 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-primary-500 text-gray-700"
+            >
+              <option value={0}>0% — Carnes frescas (sin IVA)</option>
+              <option value={15}>15% — Embutidos y procesados</option>
+            </select>
+            <p className="text-xs text-gray-500 mt-1.5 leading-snug">
+              Define el IVA que se aplicará a este producto al generar facturas. En Ecuador, las carnes frescas son 0% y los embutidos/procesados 15%.
+            </p>
           </div>
 
           {/* Imagen URL */}

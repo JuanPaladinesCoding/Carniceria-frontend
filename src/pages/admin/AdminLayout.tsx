@@ -8,6 +8,7 @@ import {
   Scale,
   Users,
   BarChart3,
+  FileText,
   Store,
   LogOut,
   Menu,
@@ -35,6 +36,7 @@ export const AdminLayout = () => {
   const sidebarLinks = [
     { to: '/admin', end: true, label: 'Dashboard', icon: LayoutDashboard },
     { to: '/admin/pedidos', label: 'Pedidos', icon: ShoppingBag },
+    { to: '/admin/facturas', label: 'Facturas', icon: FileText },
     { to: '/admin/productos', label: 'Productos', icon: Beef },
     { to: '/admin/categorias', label: 'Categorías', icon: FolderTree },
     { to: '/admin/inventario', label: 'Inventario / Mermas', icon: Scale },
