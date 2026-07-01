@@ -41,7 +41,7 @@ export const Header = () => {
                 Carnicería
               </span>
               <span className="font-sans font-bold text-xs tracking-wider text-gray-500 uppercase leading-none">
-                Sánchez
+                CARNITAS
               </span>
             </div>
           </Link>

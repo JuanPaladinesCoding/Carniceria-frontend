@@ -11,7 +11,7 @@ export const Footer = () => {
           {/* Logo & Description */}
           <div className="flex flex-col space-y-3">
             <h3 className="font-serif font-black text-2xl text-primary-900 tracking-tight">
-              Carnicería Sánchez
+              Carnicería CARNITAS
             </h3>
             <p className="text-gray-600 text-sm leading-relaxed max-w-sm">
               Más de 20 años sirviendo las mejores carnes frescas y embutidos artesanales con la máxima calidad y el mejor servicio de la ciudad.
@@ -66,7 +66,7 @@ export const Footer = () => {
         {/* Bottom copyright */}
         <div className="mt-12 pt-8 border-t border-primary-100/50 text-center">
           <p className="text-xs text-gray-500">
-            &copy; {currentYear} Carnicería Sánchez. Todos los derechos reservados.
+            &copy; {currentYear} Carnicería CARNITAS. Todos los derechos reservados.
           </p>
         </div>
       </div>
